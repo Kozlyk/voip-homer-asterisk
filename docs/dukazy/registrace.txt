@@ -1,0 +1,5 @@
+Test registrace linky 6001 – 29. 11. 2026
+
+19:25:19 – Se správným heslem registrace skončila odpovědí 200 OK.
+19:30:27 – Po zadání chybného hesla Asterisk opakovaně odpověděl 401. V zachyceném pokusu se neobjevilo 200 OK.
+19:41:10 – Po vrácení správného hesla se linka 6001 znovu úspěšně zaregistrovala. Asterisk odpověděl 200 OK.
