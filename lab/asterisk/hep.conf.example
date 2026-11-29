@@ -1,0 +1,5 @@
+[general]
+enabled=yes
+capture_address=IP_HEP_SERVERU:9060
+capture_id=100
+uuid_type=call-id
