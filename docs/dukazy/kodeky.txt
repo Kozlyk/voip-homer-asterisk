@@ -1,0 +1,9 @@
+Nesoulad kodeků – linka 6001, hovor na 7000
+Datum a čas pokusu: 30. 11. 2026, 21:02:56
+
+PhonerLite nabídl v SDP kodeky PCMU, G.722 a G.729.
+Asterisk měl pro linku 6001 povolený pouze PCMA.
+Nabídka neobsahovala žádný společný zvukový kodek.
+Asterisk odpověděl 488 Not Acceptable Here a hovor se nespojil.
+
+Důkazy: kodeky-nabidka-sdp.png a kodeky-nesoulad.png.
