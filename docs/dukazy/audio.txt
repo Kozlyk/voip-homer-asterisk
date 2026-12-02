@@ -1,0 +1,17 @@
+Jednosměrné audio – 2. 12. 2026
+
+Výchozí hovor 6001 → 6002, 17:56:17
+PhonerLite slyšel MicroSIP: ano
+MicroSIP slyšel PhonerLite: ano
+Snímek z Homeru: audio-vychozi.png
+
+Testovací hovor 6001 → 7602, 17:57:39
+Asterisk ztlumil zvuk od volajícího pomocí MUTEAUDIO(in).
+Homer zachytil INVITE a odpověď 200 OK.
+PhonerLite slyšel MicroSIP: ano
+MicroSIP slyšel PhonerLite: ne
+Snímek z Homeru: audio-demo.png
+
+Kontrolní hovor 6001 → 6002 po testu, [doplň čas]
+PhonerLite slyšel MicroSIP: ano
+MicroSIP slyšel PhonerLite: ano
