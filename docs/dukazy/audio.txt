@@ -12,6 +12,6 @@ PhonerLite slyšel MicroSIP: ano
 MicroSIP slyšel PhonerLite: ne
 Snímek z Homeru: audio-demo.png
 
-Kontrolní hovor 6001 → 6002 po testu, [doplň čas]
+Kontrolní hovor 6001 → 6002 po testu,
 PhonerLite slyšel MicroSIP: ano
 MicroSIP slyšel PhonerLite: ano
