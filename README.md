@@ -13,7 +13,7 @@ Propojil jsem Asterisk s Homerem přes HEP a zkoušel, podle čeho se v zachycen
 | Scénář | Co se ukázalo | Důkaz |
 | --- | --- | --- |
 | Selhání registrace | Při chybném hesle se opakovalo `401`. Po vrácení správného hesla nová registrace skončila `200 OK`. | [Zápis z registrací](docs/dukazy/registrace.txt) · [Registrace po opravě](docs/dukazy/registrace-po-oprave.png) |
-| Nesoulad kodeků | PhonerLite nabídl PCMU, G.722 a G.729. Asterisk měl pro linku 6001 povolený jen PCMA a hovor na 7000 odmítl odpovědí `488`. | [Nabídka SDP](docs/dukazy/kodeky-nabidka-sdp.png) · [Odpověď 488](docs/dukazy/kodeky-nesoulad.png) |
+| Nesoulad kodeků | PhonerLite nabídl PCMU, G.722 a G.729. Asterisk měl pro linku 6001 povolený jen PCMA a hovor na 7000 odmítl odpovědí `488`. | [Nabídka SDP](docs/dukazy/kodeky-nabidka-sdp.png) · [Odpověď 488](docs/dukazy/kodeky-nesoulad.png) · [Export SIP komunikace z Homeru (PCAP)](docs/dukazy/kodeky-nesoulad-sip.pcap) |
 | Jednosměrné audio | Hovor na 7602 se spojil. Poslechem jsem ověřil, že PhonerLite slyšel MicroSIP, zatímco MicroSIP neslyšel PhonerLite. | [SIP záznam](docs/dukazy/audio-demo.png) · [Zápis z poslechu](docs/dukazy/audio.txt) |
 
 U jednosměrného audia dokládá Homer sestavení hovoru a poslech dokládá směr zvuku. Při pokusu jsem tlumil zvuk v Asterisku pomocí `MUTEAUDIO(in)`.
